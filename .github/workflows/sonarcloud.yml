@@ -42,8 +42,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-      run: |
-        mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:4.0.0.4121:sonar \
-          -Dsonar.projectKey=dcastellnieves_my-app \
-          -Dsonar.organization=dcastellnieves \
-          -Dsonar.host.url=https://sonarcloud.io
+        run: |
+          mvn clean verify org.sonarsource.scanner.maven:sonar-maven-plugin:4.0.0.4121:sonar \
+            -Dsonar.projectKey=dcastellnieves_my-app \
+            -Dsonar.organization=dcastellnieves \
+            -Dsonar.host.url=https://sonarcloud.io

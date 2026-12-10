@@ -4,8 +4,9 @@ name: SonarCloud Analysis
 on:
   push:
     branches:
-      - main
+      - master
       - develop
+      - main
   pull_request:
     types: [opened, synchronize, reopened]
   workflow_dispatch: {}  # Permite lanzarlo manualmente desde la pestaña Actions
